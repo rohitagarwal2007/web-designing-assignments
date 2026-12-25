@@ -39,4 +39,4 @@ This repository contains 18 HTML5 assignments completed as part of the **Web Des
 ## How to Run Locally
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/rohitagarwal2007/web-designing-assignments/edit/main/README.md]
+   git clone [https://github.com/rohitagarwal2007/web-designing-assignments/tree/main]
